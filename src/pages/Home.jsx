@@ -2,7 +2,9 @@ import {Search,CalendarDays} from "lucide-react";
 import CategoryCard from "../components/categoryCard";
 import { categories } from "../constants/categories";
 import OfferBanner from "../components/OfferBanner";
-
+import HowItWorks from "../components/HowItWork";
+import PartnerBanner from "../components/partnerBanner";
+import Footer from "./Footer";
 function  Home(){
     return(
         <main className=" min-h-screen bg-[#faf8f6]">
@@ -119,8 +121,14 @@ function  Home(){
 
 {/* Featured Offer */}
 <OfferBanner />
+
         </section>
+        {/*howitwork*/}
+       <HowItWorks/>
+       <PartnerBanner/>
+            <Footer/>
         </main>
+   
     )
 }
 export default Home;
