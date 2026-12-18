@@ -9,7 +9,7 @@ const iconMap = {
 
 function HowItWorks() {
   return (
-    <section className="w-full border-t border-gray-200/70 bg-white py-16">
+    <section className="w-full  mt-8 border-t border-gray-200/70 bg-white py-16">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         
         {/* Section Heading */}

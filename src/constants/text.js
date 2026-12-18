@@ -89,6 +89,21 @@ export const footerText={
 
   
   
+export const topSalonsText = {
+  heading: "Top salons",
+  subtitle: "Highest rated on UrSaloon",
+  seeAll: "See all →",
+  reviews: "reviews",
+  from: "From",
+  open: "Open",
+  closes: "closes",
+  book: "Book",
+  seeEverySalon: "See every salon",
+  filterDescription: "Filter by service, price and rating.",
+  exploreSalons: "Explore salons",
+  favourite: "Add to favourites",
+};
+
 
 
 

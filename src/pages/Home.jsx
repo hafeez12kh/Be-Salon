@@ -4,13 +4,16 @@ import { categories } from "../constants/categories";
 import OfferBanner from "../components/OfferBanner";
 import HowItWorks from "../components/HowItWork";
 import PartnerBanner from "../components/partnerBanner";
-import Footer from "./Footer";
+import Footer from "../components/Footer";
+import TopSalon from "../components/TopSalon";
+import Navbar from "../components/Navbar";
 function  Home(){
     return(
-        <main className=" min-h-screen bg-[#faf8f6]">
-            
-<section className="mx-auto w-full max-w-6xl px-4 pt-6 sm:px-6 lg:px-8">
 
+        <main className=" min-h-screen bg-[#faf8f6]">
+         <Navbar  />   
+<section className="mx-auto w-full max-w-6xl px-4 pt-4 sm:px-6 lg:px-8">
+  
   {/* Heading and Search */}
   <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-center">
 
@@ -121,8 +124,9 @@ function  Home(){
 
 {/* Featured Offer */}
 <OfferBanner />
-
+   <TopSalon/>
         </section>
+        
         {/*howitwork*/}
        <HowItWorks/>
        <PartnerBanner/>

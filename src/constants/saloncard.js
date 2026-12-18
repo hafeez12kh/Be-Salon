@@ -1,0 +1,36 @@
+
+export const topSalons = [
+  {
+    id: 1,
+    name: "Zen Wellness Spa",
+    category: "Spa",
+    location: "Chennai",
+    rating: 4.7,
+    reviews: 92,
+    price: 800,
+    closingTime: "8:00 PM",
+    image: "/images/spa.jpeg",
+  },
+  {
+    id: 2,
+    name: "LuxChain -- Bandra West",
+    category: "Unisex salon",
+    location: "Mumbai",
+    rating: 4.6,
+    reviews: 118,
+    price: 1200,
+    closingTime: "8:00 PM",
+    image: "/images/parlour.jpeg",
+  },
+  {
+    id: 3,
+    name: "Serenity Day Spa",
+    category: "Spa",
+    location: "Mumbai",
+    rating: 4.5,
+    reviews: 104,
+    price: 800,
+    closingTime: "8:00 PM",
+    image: "/images/category.spa.jpeg",
+  },
+];
